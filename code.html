@@ -1,0 +1,1036 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  
+  <!-- SEO Meta Tags -->
+  <title>UroMed CLINIC | Premier Urological Health & Specialist Medical Care</title>
+  <meta name="description" content="UroMed CLINIC provides world-class urological care, expert nephrology, robotics surgery, and compassionate treatment. Book appointments online with top medical specialists."/>
+  <meta name="keywords" content="Urology clinic, urologist, kidney health, prostate care, uro-surgery, medical specialists, appointment booking, healthcare"/>
+  <meta name="author" content="UroMed CLINIC"/>
+  <meta name="robots" content="index, follow"/>
+  <link rel="canonical" href="http://localhost:8080/"/>
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website"/>
+  <meta property="og:url" content="http://localhost:8080/"/>
+  <meta property="og:title" content="UroMed CLINIC | Premier Urological Health & Care"/>
+  <meta property="og:description" content="Leading the way in comprehensive urological care with expert specialists and patient-centered treatment."/>
+  <meta property="og:image" content="https://lh3.googleusercontent.com/aida-public/AB6AXuBtypLisPrjIcVyDj4gM-e8GNQKu2CZXTUbpoB5-VU9D7-2JW9q-7rbWh9IVDt5DHvzLXbrkQlTTw-2LKuMRWNw-l-217AFXejavGgGm8VWiGSZ05HvooHYlEpoiI2wactJo1hLVDV9dFeMLooMiP7QgySc_Bp2OSHoQ8mVO0apLL-0ZuaUJnsrCX6ryTfGv6U_IzACM7k4FMIhqQhVxbmH5W7HVdKtzBOeyiYl9HQjASJWzsREGfOP"/>
+
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary_large_image"/>
+  <meta property="twitter:title" content="UroMed CLINIC | Specialist Care"/>
+  <meta property="twitter:description" content="Book expert urological appointments online with our leading medical specialists."/>
+
+  <!-- Preconnect & Performance Optimizations -->
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link rel="preconnect" href="https://cdn.tailwindcss.com"/>
+
+  <style>
+    @layer base {
+      html, body { margin: 0; padding: 0; }
+      body { overscroll-behavior: none; }
+      main > :first-child { margin-top: 0 !important; }
+      main > :last-child { margin-bottom: 0 !important; }
+    }
+    ::-webkit-scrollbar { width: 8px; }
+    ::-webkit-scrollbar-track { background: #f1f5f9; }
+    ::-webkit-scrollbar-thumb { background: #94a3b8; border-radius: 4px; }
+    ::-webkit-scrollbar-thumb:hover { background: #64748b; }
+
+    /* Zoom and Pop-Up Interactive Micro-Interactions for ALL Buttons and Options */
+    .zoom-popup {
+      transition: transform 0.28s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.28s cubic-bezier(0.34, 1.56, 0.64, 1), background-color 0.2s ease, border-color 0.2s ease;
+      will-change: transform, box-shadow;
+      cursor: pointer;
+    }
+    .zoom-popup:hover {
+      transform: translateY(-6px) scale(1.045);
+      box-shadow: 0 14px 28px -4px rgba(0, 71, 141, 0.18), 0 6px 12px -2px rgba(0, 0, 0, 0.08);
+      z-index: 20;
+    }
+    .zoom-popup:active {
+      transform: translateY(-1px) scale(0.98);
+      box-shadow: 0 4px 8px -2px rgba(0, 71, 141, 0.15);
+    }
+
+    /* Extra Pop-up Zoom for Nav & Badges */
+    .zoom-popup-sm {
+      transition: transform 0.25s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.25s ease, background-color 0.2s ease;
+      will-change: transform;
+      cursor: pointer;
+    }
+    .zoom-popup-sm:hover {
+      transform: translateY(-3px) scale(1.08);
+      box-shadow: 0 8px 16px -2px rgba(0, 71, 141, 0.15);
+    }
+    .zoom-popup-sm:active {
+      transform: translateY(0) scale(0.96);
+    }
+
+    /* Modal Backdrop Blur Animation */
+    .modal-backdrop {
+      transition: opacity 0.3s ease-in-out;
+    }
+    .modal-card {
+      transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1), opacity 0.3s ease;
+    }
+  </style>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "outline": "#727783",
+            "surface-container-high": "#e6e8ea",
+            "inverse-primary": "#a9c7ff",
+            "on-primary-fixed": "#001b3d",
+            "on-secondary-fixed-variant": "#38485d",
+            "primary-container": "#005eb8",
+            "on-secondary-container": "#54647a",
+            "primary": "#00478d",
+            "on-primary": "#ffffff",
+            "on-primary-container": "#c8daff",
+            "surface-container-low": "#f2f4f6",
+            "on-primary-fixed-variant": "#00468c",
+            "on-tertiary": "#ffffff",
+            "background": "#f7f9fb",
+            "on-error": "#ffffff",
+            "on-secondary-fixed": "#0b1c30",
+            "secondary-fixed-dim": "#b7c8e1",
+            "error-container": "#ffdad6",
+            "tertiary-fixed": "#c9e6ff",
+            "inverse-surface": "#2d3133",
+            "on-surface": "#191c1e",
+            "tertiary": "#004c6f",
+            "on-tertiary-fixed": "#001e2f",
+            "surface-variant": "#e0e3e5",
+            "tertiary-container": "#006591",
+            "on-tertiary-container": "#b5deff",
+            "on-secondary": "#ffffff",
+            "on-surface-variant": "#424752",
+            "surface-container-highest": "#e0e3e5",
+            "primary-fixed-dim": "#a9c7ff",
+            "secondary-fixed": "#d3e4fe",
+            "on-background": "#191c1e",
+            "surface-tint": "#005db6",
+            "surface-container-lowest": "#ffffff",
+            "error": "#ba1a1a",
+            "primary-fixed": "#d6e3ff",
+            "on-error-container": "#93000a",
+            "surface-dim": "#d8dadc",
+            "secondary-container": "#d0e1fb",
+            "surface-bright": "#f7f9fb",
+            "surface-container": "#eceef0",
+            "secondary": "#505f76",
+            "tertiary-fixed-dim": "#89ceff",
+            "on-tertiary-fixed-variant": "#004c6e",
+            "surface": "#f7f9fb",
+            "outline-variant": "#c2c6d4",
+            "inverse-on-surface": "#eff1f3"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.125rem",
+            "lg": "0.25rem",
+            "xl": "0.5rem",
+            "full": "0.75rem",
+            "2xl": "1rem",
+            "3xl": "1.5rem"
+          },
+          "spacing": {
+            "md": "24px",
+            "sm": "12px",
+            "margin-desktop": "64px",
+            "lg": "48px",
+            "margin-mobile": "16px",
+            "xl": "80px",
+            "gutter": "24px",
+            "xs": "4px",
+            "base": "8px"
+          },
+          "fontFamily": {
+            "body-sm": ["Inter", "sans-serif"],
+            "label-md": ["Inter", "sans-serif"],
+            "display-lg": ["Inter", "sans-serif"],
+            "body-lg": ["Inter", "sans-serif"],
+            "headline-lg": ["Inter", "sans-serif"],
+            "body-md": ["Inter", "sans-serif"],
+            "headline-sm": ["Inter", "sans-serif"],
+            "label-sm": ["Inter", "sans-serif"],
+            "headline-lg-mobile": ["Inter", "sans-serif"],
+            "headline-md": ["Inter", "sans-serif"]
+          }
+        }
+      }
+    }
+  </script>
+
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet" media="print" onload="this.media='all'"/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" media="print" onload="this.media='all'"/>
+
+  <!-- JSON-LD Structured Data for SEO -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "MedicalClinic",
+    "name": "UroMed CLINIC",
+    "url": "http://localhost:8080/",
+    "logo": "https://lh3.googleusercontent.com/aida/AP1WRLtoWL4ycR9j7j9-CzgMIltM2uGMkl8_FZjQ4YVdX_PtGCSolgBjK-hZEUS71QNWHuewjVinkUqicbMn91WYrqAz5bHbsDTVuNFlcWEGNDyaH16Boip9FWLjpfMcfvPK8O3dMj5bnzxVeqXjBydcsOTmP0Qw2Njp2xeTItUsxdcDU3zd35D61KW22ksYKcXg7DaTpkRSxNJMw4lz7JBWx1o3nhAQnhWa9ro6-bYXpl4IRWz9lY0e0A2O-Q",
+    "description": "Comprehensive urological care and specialist treatment with patient-centered technology.",
+    "telephone": "+18005550199",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "123 Medical Plaza South",
+      "addressLocality": "Clinical District",
+      "addressRegion": "NY",
+      "postalCode": "10012",
+      "addressCountry": "US"
+    },
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+        "opens": "08:00",
+        "closes": "18:00"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": "Saturday",
+        "opens": "09:00",
+        "closes": "13:00"
+      }
+    ]
+  }
+  </script>
+</head>
+<body class="bg-surface font-body-md text-on-surface antialiased selection:bg-primary selection:text-white">
+
+  <!-- Header -->
+  <header class="fixed top-0 w-full z-50 bg-surface/90 backdrop-blur-md shadow-[0_1px_8px_rgba(0,0,0,0.04)]">
+    <div class="h-20 w-full px-margin-mobile md:px-margin-desktop flex items-center justify-between">
+      
+      <!-- Logo Brand -->
+      <a href="#home" class="flex items-center gap-base group zoom-popup-sm">
+        <img alt="UroMed CLINIC Logo" class="h-9 w-auto object-contain transition-transform group-hover:rotate-6" decoding="async" fetchpriority="high" src="https://lh3.googleusercontent.com/aida/AP1WRLtoWL4ycR9j7j9-CzgMIltM2uGMkl8_FZjQ4YVdX_PtGCSolgBjK-hZEUS71QNWHuewjVinkUqicbMn91WYrqAz5bHbsDTVuNFlcWEGNDyaH16Boip9FWLjpfMcfvPK8O3dMj5bnzxVeqXjBydcsOTmP0Qw2Njp2xeTItUsxdcDU3zd35D61KW22ksYKcXg7DaTpkRSxNJMw4lz7JBWx1o3nhAQnhWa9ro6-bYXpl4IRWz9lY0e0A2O-Q"/>
+        <span class="font-headline-sm text-headline-sm text-primary font-extrabold tracking-tight">UroMed <span class="text-tertiary">CLINIC</span></span>
+      </a>
+
+      <!-- Navigation Bar -->
+      <nav class="hidden lg:flex items-center gap-lg">
+        <a class="nav-link zoom-popup-sm font-label-md text-primary font-bold px-sm py-xs rounded-full hover:bg-primary/10 transition-all" data-path="home" href="#home">Home</a>
+        <a class="nav-link zoom-popup-sm font-label-md text-on-surface-variant hover:text-primary font-medium px-sm py-xs rounded-full hover:bg-primary/5 transition-all" data-path="services" href="#services">Services</a>
+        <a class="nav-link zoom-popup-sm font-label-md text-on-surface-variant hover:text-primary font-medium px-sm py-xs rounded-full hover:bg-primary/5 transition-all" data-path="doctors" href="#doctors">Doctors</a>
+        <a class="nav-link zoom-popup-sm font-label-md text-on-surface-variant hover:text-primary font-medium px-sm py-xs rounded-full hover:bg-primary/5 transition-all" data-path="patients" href="#patients">Patients</a>
+        <a class="nav-link zoom-popup-sm font-label-md text-on-surface-variant hover:text-primary font-medium px-sm py-xs rounded-full hover:bg-primary/5 transition-all" data-path="news" href="#news">News</a>
+        <a class="nav-link zoom-popup-sm font-label-md text-on-surface-variant hover:text-primary font-medium px-sm py-xs rounded-full hover:bg-primary/5 transition-all" data-path="faq" href="#faq">FAQ</a>
+      </nav>
+
+      <!-- Action Buttons -->
+      <div class="flex items-center gap-md">
+        <button onclick="openEmergencyModal()" class="zoom-popup bg-error-container text-on-error-container px-md py-base rounded-full font-label-md flex items-center gap-xs hover:bg-error hover:text-white transition-all shadow-sm">
+          <span class="material-symbols-outlined text-[18px] animate-pulse">emergency</span>
+          <span>EMERGENCY</span>
+        </button>
+
+        <button onclick="openUserModal()" title="Patient Portal" class="zoom-popup-sm w-10 h-10 rounded-full bg-primary-container hover:bg-primary text-on-primary-container hover:text-white flex items-center justify-center transition-all shadow-sm">
+          <span class="material-symbols-outlined text-[20px]">person</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="w-full pt-20 bg-surface" id="home">
+    <div class="flex flex-col w-full bg-surface relative overflow-hidden">
+      
+      <!-- Hero Section -->
+      <section class="relative w-full py-xl px-margin-mobile md:px-margin-desktop overflow-hidden bg-surface-container-low rounded-3xl mx-auto max-w-[1360px] mt-lg shadow-sm border border-outline-variant/20">
+        <!-- Hero Background Image (Optimized Speed) -->
+        <div class="absolute inset-0 w-full h-full bg-cover bg-center opacity-30 pointer-events-none" decoding="async" fetchpriority="high" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBtypLisPrjIcVyDj4gM-e8GNQKu2CZXTUbpoB5-VU9D7-2JW9q-7rbWh9IVDt5DHvzLXbrkQlTTw-2LKuMRWNw-l-217AFXejavGgGm8VWiGSZ05HvooHYlEpoiI2wactJo1hLVDV9dFeMLooMiP7QgySc_Bp2OSHoQ8mVO0apLL-0ZuaUJnsrCX6ryTfGv6U_IzACM7k4FMIhqQhVxbmH5W7HVdKtzBOeyiYl9HQjASJWzsREGfOP')"></div>
+        <div class="absolute inset-0 bg-gradient-to-r from-surface-container-low/95 via-surface-container-low/85 to-transparent"></div>
+        
+        <div class="relative z-10 max-w-[1280px] w-full mx-auto flex flex-col md:flex-row items-center gap-lg">
+          <div class="w-full md:w-3/5 flex flex-col gap-md">
+            <span onclick="openServiceModal('Patient-Centered Care')" class="zoom-popup-sm font-label-md text-label-md text-tertiary uppercase tracking-widest bg-tertiary-container/30 border border-tertiary/20 w-fit px-sm py-xs rounded-full inline-flex items-center gap-xs">
+              <span class="material-symbols-outlined text-sm text-tertiary">favorite</span>
+              Patient-Centered Care
+            </span>
+            
+            <h1 class="font-display-lg text-display-lg text-on-surface leading-tight text-balance font-extrabold">
+              Your Comfort, <br/>
+              <span class="text-primary relative inline-block underline decoration-tertiary/40 decoration-wavy">
+                Our Priority
+              </span>
+            </h1>
+            
+            <p class="font-body-lg text-body-lg text-on-surface-variant max-w-xl text-balance">
+              Leading the way in comprehensive urological care. Our expert team combines advanced medical technology with compassionate, patient-centered treatment in a warm, welcoming environment.
+            </p>
+            
+            <div class="flex flex-wrap items-center gap-md mt-sm">
+              <button onclick="openBookingModal()" class="zoom-popup bg-primary text-on-primary hover:bg-primary-container transition-all px-lg py-md rounded-full font-label-md flex items-center gap-sm shadow-md font-semibold text-lg">
+                <span>Book Appointment</span>
+                <span class="material-symbols-outlined text-[20px]">arrow_forward</span>
+              </button>
+              
+              <div onclick="openReviewsModal()" class="zoom-popup flex items-center gap-sm bg-surface-container-lowest p-sm px-md rounded-full shadow-sm border border-outline-variant/20 hover:border-primary/40">
+                <div class="flex -space-x-3">
+                  <img class="w-10 h-10 rounded-full border-2 border-surface object-cover shadow" loading="lazy" decoding="async" alt="Dr. Aris Thorne" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCOC38rp_LAUFwWzr-PhxCWK0Xci8AqQ5s4ACSZl5-Lqv5eGxX_GvWUmp6raaM5p9yaSBR4e15J1yHNaXDCxYvMUd7NZ3pYR9qTxZ4UyNG6c2j0MkWitJgPGUZz12p1v0tsblgpCAYUSDn6Y6zaEtpjfE2AVS9Z_bbykwsAzjlHS34HiwAc4_9V4kX5oVQzkYIAij5cL2HSq7zU3rvFIVlAdtZ-X3mH-OoVpzFi4uzFKR53iAVKREq0"/>
+                  <img class="w-10 h-10 rounded-full border-2 border-surface object-cover shadow" loading="lazy" decoding="async" alt="Dr. Elena Vance" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB09NDSWfvEIYvDcd4GtS88rp0fn8yghoOO8DTjTMhAtXn0axzMq8TDZXAarHHknfAZwaKVT7mEgBON-UPJ7V3luxVqC5pTyYu4tHKiJRy6Ag_OmmX4bUaSozlv5P_5g5q8_bMrT1STDzCs0XZGBebN2bg4L0-9605emYItOYebQqWvjTq_-sLXhxRp4wn0qgXKw716MHtFX3PWGNrudRzgV7x3kcbnR6YCnbj8owOEGU_uSMOJLZek"/>
+                  <img class="w-10 h-10 rounded-full border-2 border-surface object-cover shadow" loading="lazy" decoding="async" alt="Dr. Marcus Wright" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAGCiBo_PrNKH0skiR7e-_tFWe-WrWmAV-p-dKXldpoLfdoIbAg6FgJhHYLFE-9vSz4N65TRby7HOjWsxwOM7MuJI97gGS1Bp5b7bB8B-Hj8mi_p3ii8U-_3agX8cafZJ97Wn4byuyxHm35ji_9Hmc-mvpii6eCRjK2QjHdyXedTXLGbbrFrEfzqfLwNmWou_qm4OZgii5CgUVe-9Qq3UwsoqXyuLk8XSyUBqHiBRtck_OkQTR1VQrY"/>
+                </div>
+                <div class="flex flex-col pr-xs">
+                  <div class="flex items-center gap-xs text-amber-500">
+                    <span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+                    <span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+                    <span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+                    <span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+                    <span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+                  </div>
+                  <span class="font-label-sm text-label-sm text-on-surface-variant font-bold">Trusted by 500+ Patients</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Quick Status Card -->
+          <div class="hidden md:flex w-2/5 justify-end relative">
+            <div class="zoom-popup relative bg-surface rounded-3xl p-lg shadow-md border border-outline-variant/30 max-w-sm flex flex-col gap-sm w-full">
+              <div class="flex items-center justify-between mb-sm">
+                <h3 class="font-headline-sm text-headline-sm text-on-surface font-bold">Quick Status</h3>
+                <span class="flex h-3 w-3 relative">
+                  <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-500 opacity-75"></span>
+                  <span class="relative inline-flex rounded-full h-3 w-3 bg-emerald-600"></span>
+                </span>
+              </div>
+
+              <div onclick="openBookingModal('Today, 2:30 PM')" class="zoom-popup-sm flex items-center gap-md bg-surface-container-low hover:bg-primary/10 p-sm rounded-2xl transition-all border border-transparent hover:border-primary/20">
+                <div class="w-12 h-12 rounded-full bg-primary-container/30 text-primary flex items-center justify-center">
+                  <span class="material-symbols-outlined text-2xl">schedule</span>
+                </div>
+                <div>
+                  <p class="font-label-md text-label-md text-on-surface font-semibold">Next Available Slot</p>
+                  <p class="font-body-sm text-body-sm text-primary font-bold mt-xs">Today, 2:30 PM</p>
+                </div>
+              </div>
+
+              <div onclick="scrollToSection('doctors')" class="zoom-popup-sm flex items-center gap-md bg-surface-container-low hover:bg-tertiary/10 p-sm rounded-2xl transition-all border border-transparent hover:border-tertiary/20">
+                <div class="w-12 h-12 rounded-full bg-tertiary-container/30 text-tertiary flex items-center justify-center">
+                  <span class="material-symbols-outlined text-2xl">diversity_1</span>
+                </div>
+                <div>
+                  <p class="font-label-md text-label-md text-on-surface font-semibold">Care Team</p>
+                  <p class="font-body-sm text-body-sm text-tertiary font-bold mt-xs">4 Specialists Ready</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Services Quick Options Section -->
+      <section class="w-full py-lg px-margin-mobile md:px-margin-desktop bg-surface z-10 relative mt-sm" id="services">
+        <div class="max-w-[1280px] mx-auto">
+          <div class="flex flex-col items-center text-center gap-xs mb-lg">
+            <h2 class="font-headline-lg text-headline-lg text-on-surface font-bold">Our Medical Services</h2>
+            <p class="font-body-md text-body-md text-on-surface-variant max-w-xl">Click on any service option below to learn more or request a consultation.</p>
+          </div>
+          
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-md">
+            <div onclick="openServiceModal('General Urology', 'Comprehensive evaluation and personalized treatment for kidney, bladder, and prostate conditions.')" class="zoom-popup bg-surface-container-lowest p-md rounded-3xl shadow-sm border border-outline-variant/20 flex flex-col gap-sm hover:border-primary/40">
+              <div class="w-12 h-12 rounded-2xl bg-primary-container/20 text-primary flex items-center justify-center font-bold">
+                <span class="material-symbols-outlined text-2xl">medical_services</span>
+              </div>
+              <h3 class="font-headline-sm text-on-surface font-bold">General Urology</h3>
+              <p class="font-body-sm text-on-surface-variant">Preventative care, diagnostics, and customized treatment plans.</p>
+              <span class="font-label-md text-primary flex items-center gap-xs mt-auto font-bold">Learn More <span class="material-symbols-outlined text-base">arrow_forward</span></span>
+            </div>
+
+            <div onclick="openServiceModal('Robotic Surgery', 'State-of-the-art minimally invasive surgical procedures with minimal recovery time.')" class="zoom-popup bg-surface-container-lowest p-md rounded-3xl shadow-sm border border-outline-variant/20 flex flex-col gap-sm hover:border-primary/40">
+              <div class="w-12 h-12 rounded-2xl bg-tertiary-container/20 text-tertiary flex items-center justify-center font-bold">
+                <span class="material-symbols-outlined text-2xl">precision_manufacturing</span>
+              </div>
+              <h3 class="font-headline-sm text-on-surface font-bold">Robotic Surgery</h3>
+              <p class="font-body-sm text-on-surface-variant">Precision robotic-assisted procedures reducing recovery time up to 50%.</p>
+              <span class="font-label-md text-tertiary flex items-center gap-xs mt-auto font-bold">Learn More <span class="material-symbols-outlined text-base">arrow_forward</span></span>
+            </div>
+
+            <div onclick="openServiceModal('Kidney Stone Care', 'Advanced laser lithotripsy and painless non-invasive stone removal solutions.')" class="zoom-popup bg-surface-container-lowest p-md rounded-3xl shadow-sm border border-outline-variant/20 flex flex-col gap-sm hover:border-primary/40">
+              <div class="w-12 h-12 rounded-2xl bg-secondary-container/30 text-secondary flex items-center justify-center font-bold">
+                <span class="material-symbols-outlined text-2xl">hdr_weak</span>
+              </div>
+              <h3 class="font-headline-sm text-on-surface font-bold">Kidney Stone Care</h3>
+              <p class="font-body-sm text-on-surface-variant">Laser treatments, stone prevention strategies, and rapid pain relief.</p>
+              <span class="font-label-md text-secondary flex items-center gap-xs mt-auto font-bold">Learn More <span class="material-symbols-outlined text-base">arrow_forward</span></span>
+            </div>
+
+            <div onclick="openServiceModal('Prostate Health', 'Early screening, advanced therapies, and holistic wellness programs for men.')" class="zoom-popup bg-surface-container-lowest p-md rounded-3xl shadow-sm border border-outline-variant/20 flex flex-col gap-sm hover:border-primary/40">
+              <div class="w-12 h-12 rounded-2xl bg-amber-500/15 text-amber-700 flex items-center justify-center font-bold">
+                <span class="material-symbols-outlined text-2xl">health_and_safety</span>
+              </div>
+              <h3 class="font-headline-sm text-on-surface font-bold">Prostate Health</h3>
+              <p class="font-body-sm text-on-surface-variant">Comprehensive health monitoring, PSA testing, and modern treatment options.</p>
+              <span class="font-label-md text-amber-700 flex items-center gap-xs mt-auto font-bold">Learn More <span class="material-symbols-outlined text-base">arrow_forward</span></span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Doctor Availability Section -->
+      <section class="w-full py-xl px-margin-mobile md:px-margin-desktop bg-surface z-10 relative" id="doctors">
+        <div class="max-w-[1280px] mx-auto flex flex-col gap-lg">
+          <div class="flex flex-col items-center text-center gap-sm">
+            <h2 class="font-headline-lg text-headline-lg text-on-surface font-bold">Meet Our Specialists</h2>
+            <p class="font-body-md text-body-md text-on-surface-variant max-w-2xl">Plan your visit easily. Select any specialist card or day option to view detailed profile and schedule an appointment.</p>
+          </div>
+          
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-md">
+            
+            <!-- Dr Aris -->
+            <div onclick="openDoctorModal('Dr. Aris Thorne', 'Senior Urologist', 'Mon, Wed', '9:00 AM – 2:00 PM', 'Specializing in urologic oncology, complex prostate care, and over 18 years of clinical leadership.')" class="zoom-popup bg-surface-container-lowest rounded-3xl p-md shadow-sm border border-outline-variant/20 flex flex-col gap-md hover:border-primary/40">
+              <div class="flex items-center gap-md">
+                <div class="w-14 h-14 rounded-full bg-primary-container/20 text-primary flex items-center justify-center font-headline-sm font-bold shadow-inner">AR</div>
+                <div>
+                  <div class="font-headline-sm text-headline-sm font-bold text-on-surface">Dr. Aris Thorne</div>
+                  <div class="font-body-sm text-body-sm text-primary font-semibold mt-xs">Senior Urologist</div>
+                </div>
+              </div>
+              <div class="h-px w-full bg-outline-variant/20"></div>
+              <div class="flex flex-col gap-xs">
+                <div class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider mb-xs font-semibold">Available Days</div>
+                <div class="flex gap-xs flex-wrap">
+                  <span onclick="event.stopPropagation(); openDoctorModal('Dr. Aris Thorne', 'Senior Urologist', 'Mon', '9:00 AM – 2:00 PM')" class="zoom-popup-sm bg-primary/10 text-primary hover:bg-primary hover:text-white px-sm py-xs rounded-full font-label-sm font-bold">Mon</span>
+                  <span onclick="event.stopPropagation(); openDoctorModal('Dr. Aris Thorne', 'Senior Urologist', 'Wed', '9:00 AM – 2:00 PM')" class="zoom-popup-sm bg-primary/10 text-primary hover:bg-primary hover:text-white px-sm py-xs rounded-full font-label-sm font-bold">Wed</span>
+                </div>
+              </div>
+              <div class="flex flex-col gap-xs mt-auto">
+                <div class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider mb-xs font-semibold">Timing</div>
+                <div class="font-body-md text-body-md text-on-surface font-semibold">9:00 AM – 2:00 PM</div>
+              </div>
+              <button class="zoom-popup-sm w-full mt-xs bg-primary-container/20 text-primary hover:bg-primary hover:text-white py-xs rounded-xl font-label-md font-bold transition-all">Book Doctor</button>
+            </div>
+
+            <!-- Dr Elena -->
+            <div onclick="openDoctorModal('Dr. Elena Vance', 'Nephrologist', 'Tue, Thu', '1:00 PM – 6:00 PM', 'Expert in renal health, chronic kidney disease prevention, and hypertension management.')" class="zoom-popup bg-surface-container-lowest rounded-3xl p-md shadow-sm border border-outline-variant/20 flex flex-col gap-md hover:border-tertiary/40">
+              <div class="flex items-center gap-md">
+                <div class="w-14 h-14 rounded-full bg-tertiary-container/20 text-tertiary flex items-center justify-center font-headline-sm font-bold shadow-inner">EL</div>
+                <div>
+                  <div class="font-headline-sm text-headline-sm font-bold text-on-surface">Dr. Elena Vance</div>
+                  <div class="font-body-sm text-body-sm text-tertiary font-semibold mt-xs">Nephrologist</div>
+                </div>
+              </div>
+              <div class="h-px w-full bg-outline-variant/20"></div>
+              <div class="flex flex-col gap-xs">
+                <div class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider mb-xs font-semibold">Available Days</div>
+                <div class="flex gap-xs flex-wrap">
+                  <span onclick="event.stopPropagation(); openDoctorModal('Dr. Elena Vance', 'Nephrologist', 'Tue', '1:00 PM – 6:00 PM')" class="zoom-popup-sm bg-tertiary/10 text-tertiary hover:bg-tertiary hover:text-white px-sm py-xs rounded-full font-label-sm font-bold">Tue</span>
+                  <span onclick="event.stopPropagation(); openDoctorModal('Dr. Elena Vance', 'Nephrologist', 'Thu', '1:00 PM – 6:00 PM')" class="zoom-popup-sm bg-tertiary/10 text-tertiary hover:bg-tertiary hover:text-white px-sm py-xs rounded-full font-label-sm font-bold">Thu</span>
+                </div>
+              </div>
+              <div class="flex flex-col gap-xs mt-auto">
+                <div class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider mb-xs font-semibold">Timing</div>
+                <div class="font-body-md text-body-md text-on-surface font-semibold">1:00 PM – 6:00 PM</div>
+              </div>
+              <button class="zoom-popup-sm w-full mt-xs bg-tertiary-container/20 text-tertiary hover:bg-tertiary hover:text-white py-xs rounded-xl font-label-md font-bold transition-all">Book Doctor</button>
+            </div>
+
+            <!-- Dr Marcus -->
+            <div onclick="openDoctorModal('Dr. Marcus Wright', 'Uro-Surgeon', 'Mon, Fri', '8:00 AM – 1:00 PM', 'Pioneer in robotic urological surgery, laparoscopic procedures, and kidney reconstruction.')" class="zoom-popup bg-surface-container-lowest rounded-3xl p-md shadow-sm border border-outline-variant/20 flex flex-col gap-md hover:border-secondary/40">
+              <div class="flex items-center gap-md">
+                <div class="w-14 h-14 rounded-full bg-secondary-container/30 text-secondary flex items-center justify-center font-headline-sm font-bold shadow-inner">MW</div>
+                <div>
+                  <div class="font-headline-sm text-headline-sm font-bold text-on-surface">Dr. Marcus Wright</div>
+                  <div class="font-body-sm text-body-sm text-secondary font-semibold mt-xs">Uro-Surgeon</div>
+                </div>
+              </div>
+              <div class="h-px w-full bg-outline-variant/20"></div>
+              <div class="flex flex-col gap-xs">
+                <div class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider mb-xs font-semibold">Available Days</div>
+                <div class="flex gap-xs flex-wrap">
+                  <span onclick="event.stopPropagation(); openDoctorModal('Dr. Marcus Wright', 'Uro-Surgeon', 'Mon', '8:00 AM – 1:00 PM')" class="zoom-popup-sm bg-secondary/10 text-secondary hover:bg-secondary hover:text-white px-sm py-xs rounded-full font-label-sm font-bold">Mon</span>
+                  <span onclick="event.stopPropagation(); openDoctorModal('Dr. Marcus Wright', 'Uro-Surgeon', 'Fri', '8:00 AM – 1:00 PM')" class="zoom-popup-sm bg-secondary/10 text-secondary hover:bg-secondary hover:text-white px-sm py-xs rounded-full font-label-sm font-bold">Fri</span>
+                </div>
+              </div>
+              <div class="flex flex-col gap-xs mt-auto">
+                <div class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider mb-xs font-semibold">Timing</div>
+                <div class="font-body-md text-body-md text-on-surface font-semibold">8:00 AM – 1:00 PM</div>
+              </div>
+              <button class="zoom-popup-sm w-full mt-xs bg-secondary-container/30 text-secondary hover:bg-secondary hover:text-white py-xs rounded-xl font-label-md font-bold transition-all">Book Doctor</button>
+            </div>
+
+            <!-- Dr Sarah -->
+            <div onclick="openDoctorModal('Dr. Sarah Chen', 'Diagnostic Specialist', 'Wed, Fri, Sat', '10:00 AM – 4:00 PM', 'Leading specialist in advanced ultrasound imaging, MRI diagnostic scans, and early pathology analysis.')" class="zoom-popup bg-surface-container-lowest rounded-3xl p-md shadow-sm border border-outline-variant/20 flex flex-col gap-md hover:border-amber-500/40">
+              <div class="flex items-center gap-md">
+                <div class="w-14 h-14 rounded-full bg-amber-500/20 text-amber-700 flex items-center justify-center font-headline-sm font-bold shadow-inner">SC</div>
+                <div>
+                  <div class="font-headline-sm text-headline-sm font-bold text-on-surface">Dr. Sarah Chen</div>
+                  <div class="font-body-sm text-body-sm text-amber-700 font-semibold mt-xs">Diagnostic Specialist</div>
+                </div>
+              </div>
+              <div class="h-px w-full bg-outline-variant/20"></div>
+              <div class="flex flex-col gap-xs">
+                <div class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider mb-xs font-semibold">Available Days</div>
+                <div class="flex gap-xs flex-wrap">
+                  <span onclick="event.stopPropagation(); openDoctorModal('Dr. Sarah Chen', 'Diagnostic Specialist', 'Wed', '10:00 AM – 4:00 PM')" class="zoom-popup-sm bg-amber-500/10 text-amber-800 hover:bg-amber-600 hover:text-white px-sm py-xs rounded-full font-label-sm font-bold">Wed</span>
+                  <span onclick="event.stopPropagation(); openDoctorModal('Dr. Sarah Chen', 'Diagnostic Specialist', 'Fri', '10:00 AM – 4:00 PM')" class="zoom-popup-sm bg-amber-500/10 text-amber-800 hover:bg-amber-600 hover:text-white px-sm py-xs rounded-full font-label-sm font-bold">Fri</span>
+                  <span onclick="event.stopPropagation(); openDoctorModal('Dr. Sarah Chen', 'Diagnostic Specialist', 'Sat', '10:00 AM – 4:00 PM')" class="zoom-popup-sm bg-amber-500/10 text-amber-800 hover:bg-amber-600 hover:text-white px-sm py-xs rounded-full font-label-sm font-bold">Sat</span>
+                </div>
+              </div>
+              <div class="flex flex-col gap-xs mt-auto">
+                <div class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider mb-xs font-semibold">Timing</div>
+                <div class="font-body-md text-body-md text-on-surface font-semibold">10:00 AM – 4:00 PM</div>
+              </div>
+              <button class="zoom-popup-sm w-full mt-xs bg-amber-500/20 text-amber-800 hover:bg-amber-600 hover:text-white py-xs rounded-xl font-label-md font-bold transition-all">Book Doctor</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Insurance & Billing Options -->
+      <section class="w-full py-xl px-margin-mobile md:px-margin-desktop bg-surface-container-low z-10 relative">
+        <div class="max-w-[1280px] mx-auto flex flex-col gap-lg items-center text-center">
+          <div class="flex flex-col gap-sm max-w-2xl">
+            <h2 class="font-headline-lg text-headline-lg text-on-surface font-bold">Insurance & Billing</h2>
+            <p class="font-body-md text-body-md text-on-surface-variant">We accept all major insurance providers. Hover or click on any plan to check coverage details.</p>
+          </div>
+          
+          <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-md w-full">
+            <div onclick="openInsuranceModal('Medicare')" class="zoom-popup bg-surface border border-outline-variant/30 hover:border-primary p-md rounded-2xl flex flex-col items-center justify-center font-headline-sm text-primary font-bold shadow-sm hover:shadow-md">
+              <span>Medicare</span>
+              <span class="text-xs font-normal text-on-surface-variant mt-1">100% In-Network</span>
+            </div>
+            <div onclick="openInsuranceModal('BlueShield')" class="zoom-popup bg-surface border border-outline-variant/30 hover:border-primary p-md rounded-2xl flex flex-col items-center justify-center font-headline-sm text-blue-600 font-bold shadow-sm hover:shadow-md">
+              <span>BlueShield</span>
+              <span class="text-xs font-normal text-on-surface-variant mt-1">In-Network</span>
+            </div>
+            <div onclick="openInsuranceModal('Aetna')" class="zoom-popup bg-surface border border-outline-variant/30 hover:border-primary p-md rounded-2xl flex flex-col items-center justify-center font-headline-sm text-red-600 font-bold shadow-sm hover:shadow-md">
+              <span>Aetna</span>
+              <span class="text-xs font-normal text-on-surface-variant mt-1">In-Network</span>
+            </div>
+            <div onclick="openInsuranceModal('Cigna')" class="zoom-popup bg-surface border border-outline-variant/30 hover:border-primary p-md rounded-2xl flex flex-col items-center justify-center font-headline-sm text-emerald-600 font-bold shadow-sm hover:shadow-md">
+              <span>Cigna</span>
+              <span class="text-xs font-normal text-on-surface-variant mt-1">In-Network</span>
+            </div>
+            <div onclick="openInsuranceModal('Humana')" class="zoom-popup bg-surface border border-outline-variant/30 hover:border-primary p-md rounded-2xl flex flex-col items-center justify-center font-headline-sm text-amber-600 font-bold shadow-sm hover:shadow-md">
+              <span>Humana</span>
+              <span class="text-xs font-normal text-on-surface-variant mt-1">In-Network</span>
+            </div>
+            <div onclick="openInsuranceModal('UnitedHealthcare')" class="zoom-popup bg-surface border border-outline-variant/30 hover:border-primary p-md rounded-2xl flex flex-col items-center justify-center font-headline-sm text-indigo-600 font-bold shadow-sm hover:shadow-md">
+              <span>United</span>
+              <span class="text-xs font-normal text-on-surface-variant mt-1">In-Network</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Patient Testimonials -->
+      <section class="w-full py-xl px-margin-mobile md:px-margin-desktop bg-surface z-10 relative" id="patients">
+        <div class="max-w-[1280px] mx-auto flex flex-col gap-lg">
+          <div class="flex flex-col items-center text-center gap-sm">
+            <h2 class="font-headline-lg text-headline-lg text-on-surface font-bold">Patient Stories</h2>
+            <p class="font-body-md text-body-md text-on-surface-variant max-w-2xl">Hear from our patients about their experiences and recovery journey with UroMed CLINIC.</p>
+          </div>
+          
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-md">
+            <div onclick="openTestimonialModal('James M.', 'The staff made me feel incredibly comfortable during a very stressful time. Dr. Thorne explained everything clearly and put my mind at ease.')" class="zoom-popup bg-surface-container-lowest rounded-3xl p-lg shadow-sm border border-outline-variant/20 flex flex-col gap-md hover:border-primary/40">
+              <div class="flex text-amber-500">
+                <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+                <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+                <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+                <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+                <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+              </div>
+              <p class="font-body-lg text-body-lg text-on-surface-variant flex-grow">"The staff made me feel incredibly comfortable during a very stressful time. Dr. Thorne explained everything clearly and put my mind at ease."</p>
+              <div class="font-label-md text-label-md text-on-surface font-bold mt-sm flex items-center justify-between">
+                <span>- James M.</span>
+                <span class="text-xs text-primary">Verified Patient</span>
+              </div>
+            </div>
+
+            <div onclick="openTestimonialModal('Sarah T.', 'Exceptional care from start to finish. The facility is state-of-the-art and the nurses are genuinely compassionate.')" class="zoom-popup bg-surface-container-lowest rounded-3xl p-lg shadow-sm border border-outline-variant/20 flex flex-col gap-md hover:border-primary/40">
+              <div class="flex text-amber-500">
+                <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+                <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+                <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+                <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+                <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+              </div>
+              <p class="font-body-lg text-body-lg text-on-surface-variant flex-grow">"Exceptional care from start to finish. The facility is state-of-the-art and the nurses are genuinely compassionate."</p>
+              <div class="font-label-md text-label-md text-on-surface font-bold mt-sm flex items-center justify-between">
+                <span>- Sarah T.</span>
+                <span class="text-xs text-primary">Verified Patient</span>
+              </div>
+            </div>
+
+            <div onclick="openTestimonialModal('Robert K.', 'I highly recommend Dr. Wright. His surgical expertise and follow-up care were outstanding. I\'m grateful for my quick recovery.')" class="zoom-popup bg-surface-container-lowest rounded-3xl p-lg shadow-sm border border-outline-variant/20 flex flex-col gap-md hover:border-primary/40">
+              <div class="flex text-amber-500">
+                <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+                <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+                <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+                <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+                <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+              </div>
+              <p class="font-body-lg text-body-lg text-on-surface-variant flex-grow">"I highly recommend Dr. Wright. His surgical expertise and follow-up care were outstanding. I'm grateful for my quick recovery."</p>
+              <div class="font-label-md text-label-md text-on-surface font-bold mt-sm flex items-center justify-between">
+                <span>- Robert K.</span>
+                <span class="text-xs text-primary">Verified Patient</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Latest News & Research Section -->
+      <section class="w-full py-xl px-margin-mobile md:px-margin-desktop bg-surface-container-low z-10 relative" id="news">
+        <div class="max-w-[1280px] mx-auto flex flex-col gap-lg">
+          <div class="flex flex-col items-center text-center gap-sm">
+            <h2 class="font-headline-lg text-headline-lg text-on-surface font-bold">Latest News & Research</h2>
+            <p class="font-body-md text-body-md text-on-surface-variant max-w-2xl">Stay updated with the latest breakthroughs in urological care and clinic announcements.</p>
+          </div>
+          
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-md">
+            <div onclick="openArticleModal('New Minimally Invasive Techniques', 'Research Update', 'Our clinic is now offering advanced robotic-assisted procedures that reduce recovery time by up to 50%. Patients experience minimal scarring, shorter hospital stays, and quicker return to daily activities.')" class="zoom-popup bg-surface-container-lowest rounded-3xl p-md shadow-sm border border-outline-variant/20 flex flex-col gap-md hover:border-primary/40">
+              <div class="h-48 w-full bg-gradient-to-br from-primary-container/20 to-primary/10 rounded-2xl overflow-hidden flex items-center justify-center text-primary">
+                <span class="material-symbols-outlined text-[64px] animate-pulse">science</span>
+              </div>
+              <div class="flex flex-col gap-xs">
+                <span class="font-label-sm text-label-sm text-primary uppercase tracking-wider font-bold">Research Update</span>
+                <h3 class="font-headline-sm text-headline-sm text-on-surface font-bold">New Minimally Invasive Techniques</h3>
+                <p class="font-body-sm text-body-sm text-on-surface-variant">Our clinic is now offering advanced robotic-assisted procedures that reduce recovery time by up to 50%.</p>
+              </div>
+              <span class="font-label-md text-primary font-bold flex items-center gap-xs mt-auto">Read Full Article <span class="material-symbols-outlined text-base">arrow_forward</span></span>
+            </div>
+
+            <div onclick="openArticleModal('Expanding Our Diagnostic Center', 'Clinic News', 'We\'ve recently upgraded our imaging equipment with high-resolution MRI and 3D ultrasound units to provide faster, more accurate diagnoses for our patients in record time.')" class="zoom-popup bg-surface-container-lowest rounded-3xl p-md shadow-sm border border-outline-variant/20 flex flex-col gap-md hover:border-tertiary/40">
+              <div class="h-48 w-full bg-gradient-to-br from-tertiary-container/20 to-tertiary/10 rounded-2xl overflow-hidden flex items-center justify-center text-tertiary">
+                <span class="material-symbols-outlined text-[64px] animate-pulse">domain_add</span>
+              </div>
+              <div class="flex flex-col gap-xs">
+                <span class="font-label-sm text-label-sm text-tertiary uppercase tracking-wider font-bold">Clinic News</span>
+                <h3 class="font-headline-sm text-headline-sm text-on-surface font-bold">Expanding Our Diagnostic Center</h3>
+                <p class="font-body-sm text-body-sm text-on-surface-variant">We've recently upgraded our imaging equipment to provide faster, more accurate diagnoses for our patients.</p>
+              </div>
+              <span class="font-label-md text-tertiary font-bold flex items-center gap-xs mt-auto">Read Full Article <span class="material-symbols-outlined text-base">arrow_forward</span></span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Health & Wellness Blog Section -->
+      <section class="w-full py-xl px-margin-mobile md:px-margin-desktop bg-surface z-10 relative">
+        <div class="max-w-[1280px] mx-auto flex flex-col gap-lg">
+          <div class="flex flex-col items-center text-center gap-sm">
+            <h2 class="font-headline-lg text-headline-lg text-on-surface font-bold">Health & Wellness</h2>
+            <p class="font-body-md text-body-md text-on-surface-variant max-w-2xl">Educational resources and tips for maintaining optimal urological health.</p>
+          </div>
+          
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-md">
+            
+            <div onclick="openBlogModal('5 Habits for Better Kidney Health', 'Prevention', 'Drinking sufficient water, maintaining balanced sodium levels, staying physically active, monitoring blood pressure, and avoiding overuse of over-the-counter painkillers are key steps to protect your kidneys.')" class="zoom-popup bg-surface-container-lowest rounded-3xl p-lg shadow-sm border border-outline-variant/20 flex flex-col gap-sm items-start hover:border-primary/40">
+              <span class="zoom-popup-sm bg-primary-container/20 text-primary px-sm py-xs rounded-full font-label-sm font-bold">Prevention</span>
+              <h3 class="font-headline-sm text-headline-sm text-on-surface font-bold mt-xs">5 Habits for Better Kidney Health</h3>
+              <p class="font-body-sm text-body-sm text-on-surface-variant mb-md flex-grow">Simple daily changes you can make to protect your kidneys and improve your overall well-being.</p>
+              <a class="font-label-md text-primary hover:text-primary-container transition-colors flex items-center gap-xs font-bold" href="javascript:void(0)">Read Article <span class="material-symbols-outlined text-[16px]">arrow_forward</span></a>
+            </div>
+
+            <div onclick="openBlogModal('Understanding Prostate-Friendly Foods', 'Diet', 'Incorporate lycopene-rich tomatoes, green tea, omega-3 fatty acids, and leafy vegetables while reducing high-saturated fat foods to maintain long-term prostate health.')" class="zoom-popup bg-surface-container-lowest rounded-3xl p-lg shadow-sm border border-outline-variant/20 flex flex-col gap-sm items-start hover:border-tertiary/40">
+              <span class="zoom-popup-sm bg-tertiary-container/20 text-tertiary px-sm py-xs rounded-full font-label-sm font-bold">Diet</span>
+              <h3 class="font-headline-sm text-headline-sm text-on-surface font-bold mt-xs">Understanding Prostate-Friendly Foods</h3>
+              <p class="font-body-sm text-body-sm text-on-surface-variant mb-md flex-grow">A guide to nutrition choices that support prostate health as you age.</p>
+              <a class="font-label-md text-tertiary hover:text-tertiary-container transition-colors flex items-center gap-xs font-bold" href="javascript:void(0)">Read Article <span class="material-symbols-outlined text-[16px]">arrow_forward</span></a>
+            </div>
+
+            <div onclick="openBlogModal('Managing Overactive Bladder', 'Lifestyle', 'Timed voiding, pelvic floor exercises, hydration management, and avoiding bladder irritants like caffeine help control OAB effectively.')" class="zoom-popup bg-surface-container-lowest rounded-3xl p-lg shadow-sm border border-outline-variant/20 flex flex-col gap-sm items-start hover:border-secondary/40">
+              <span class="zoom-popup-sm bg-secondary-container/30 text-secondary px-sm py-xs rounded-full font-label-sm font-bold">Lifestyle</span>
+              <h3 class="font-headline-sm text-headline-sm text-on-surface font-bold mt-xs">Managing Overactive Bladder</h3>
+              <p class="font-body-sm text-body-sm text-on-surface-variant mb-md flex-grow">Practical tips and strategies for dealing with OAB symptoms in your daily life.</p>
+              <a class="font-label-md text-secondary hover:text-secondary-container transition-colors flex items-center gap-xs font-bold" href="javascript:void(0)">Read Article <span class="material-symbols-outlined text-[16px]">arrow_forward</span></a>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- Detailed Interactive FAQ Accordion -->
+      <section class="w-full py-xl px-margin-mobile md:px-margin-desktop bg-surface-container-low z-10 relative" id="faq">
+        <div class="max-w-[800px] mx-auto flex flex-col gap-lg">
+          <div class="flex flex-col items-center text-center gap-sm">
+            <h2 class="font-headline-lg text-headline-lg text-on-surface font-bold">Frequently Asked Questions</h2>
+            <p class="font-body-md text-body-md text-on-surface-variant">Find answers to common questions about your visit, procedures, and prescriptions.</p>
+          </div>
+          
+          <div class="flex flex-col gap-sm">
+            
+            <details class="zoom-popup group bg-surface-container-lowest rounded-2xl border border-outline-variant/20 shadow-sm transition-all hover:border-primary/40">
+              <summary class="flex justify-between items-center font-headline-sm text-headline-sm p-md cursor-pointer list-none text-on-surface font-bold select-none">
+                <span>What should I bring to my first appointment?</span>
+                <span class="transition-transform duration-300 group-open:rotate-180 text-primary">
+                  <span class="material-symbols-outlined">expand_more</span>
+                </span>
+              </summary>
+              <div class="p-md pt-0 text-on-surface-variant font-body-md border-t border-outline-variant/10 mt-2">
+                Please bring your government-issued photo ID, current insurance card, a complete list of current medications, and any relevant medical records or diagnostic scan results from prior healthcare providers.
+              </div>
+            </details>
+
+            <details class="zoom-popup group bg-surface-container-lowest rounded-2xl border border-outline-variant/20 shadow-sm transition-all hover:border-primary/40">
+              <summary class="flex justify-between items-center font-headline-sm text-headline-sm p-md cursor-pointer list-none text-on-surface font-bold select-none">
+                <span>Is parking available at the clinic?</span>
+                <span class="transition-transform duration-300 group-open:rotate-180 text-primary">
+                  <span class="material-symbols-outlined">expand_more</span>
+                </span>
+              </summary>
+              <div class="p-md pt-0 text-on-surface-variant font-body-md border-t border-outline-variant/10 mt-2">
+                Yes, we offer complimentary validated parking in the parking garage adjacent to our building. Please bring your parking ticket to our reception desk for validation upon arrival.
+              </div>
+            </details>
+
+            <details class="zoom-popup group bg-surface-container-lowest rounded-2xl border border-outline-variant/20 shadow-sm transition-all hover:border-primary/40">
+              <summary class="flex justify-between items-center font-headline-sm text-headline-sm p-md cursor-pointer list-none text-on-surface font-bold select-none">
+                <span>How do I request a prescription refill?</span>
+                <span class="transition-transform duration-300 group-open:rotate-180 text-primary">
+                  <span class="material-symbols-outlined">expand_more</span>
+                </span>
+              </summary>
+              <div class="p-md pt-0 text-on-surface-variant font-body-md border-t border-outline-variant/10 mt-2">
+                The fastest way to request a refill is to contact your primary pharmacy directly. They will send an electronic request to our clinical desk. Alternatively, you can request a refill via our Patient Portal.
+              </div>
+            </details>
+
+            <details class="zoom-popup group bg-surface-container-lowest rounded-2xl border border-outline-variant/20 shadow-sm transition-all hover:border-primary/40">
+              <summary class="flex justify-between items-center font-headline-sm text-headline-sm p-md cursor-pointer list-none text-on-surface font-bold select-none">
+                <span>How quickly can I schedule an urgent appointment?</span>
+                <span class="transition-transform duration-300 group-open:rotate-180 text-primary">
+                  <span class="material-symbols-outlined">expand_more</span>
+                </span>
+              </summary>
+              <div class="p-md pt-0 text-on-surface-variant font-body-md border-t border-outline-variant/10 mt-2">
+                We reserve daily emergency and same-day slots for acute urological conditions. Please call our Emergency desk or use the Emergency button at the top of the page.
+              </div>
+            </details>
+
+          </div>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="w-full bg-surface-container border-t border-outline-variant/30 py-xl" id="contact">
+    <div class="max-w-[1280px] mx-auto px-margin-mobile md:px-margin-desktop flex flex-col md:flex-row justify-between gap-xl">
+      
+      <div class="flex flex-col gap-sm">
+        <div class="flex items-center gap-base mb-sm">
+          <img alt="UroMed CLINIC Logo" class="h-7 w-auto object-contain" loading="lazy" decoding="async" src="https://lh3.googleusercontent.com/aida/AP1WRLtoWL4ycR9j7j9-CzgMIltM2uGMkl8_FZjQ4YVdX_PtGCSolgBjK-hZEUS71QNWHuewjVinkUqicbMn91WYrqAz5bHbsDTVuNFlcWEGNDyaH16Boip9FWLjpfMcfvPK8O3dMj5bnzxVeqXjBydcsOTmP0Qw2Njp2xeTItUsxdcDU3zd35D61KW22ksYKcXg7DaTpkRSxNJMw4lz7JBWx1o3nhAQnhWa9ro6-bYXpl4IRWz9lY0e0A2O-Q"/>
+          <span class="font-headline-sm text-headline-sm text-primary font-bold">UroMed CLINIC</span>
+        </div>
+        <p class="font-body-sm text-body-sm text-on-surface-variant max-w-[300px]">Providing advanced urological care with compassion and excellence since 1998.</p>
+      </div>
+
+      <div class="grid grid-cols-2 gap-lg">
+        <div>
+          <h4 class="font-label-md text-label-md text-on-surface uppercase mb-md font-bold">Clinic Location</h4>
+          <p class="font-body-sm text-body-sm text-on-surface-variant">123 Medical Plaza South<br/>Clinical District, NY 10012</p>
+        </div>
+        <div>
+          <h4 class="font-label-md text-label-md text-on-surface uppercase mb-md font-bold">Hours</h4>
+          <p class="font-body-sm text-body-sm text-on-surface-variant">Mon-Fri: 8:00 AM - 6:00 PM<br/>Sat: 9:00 AM - 1:00 PM</p>
+        </div>
+      </div>
+
+      <div class="flex flex-col gap-md">
+        <h4 class="font-label-md text-label-md text-on-surface uppercase font-bold">Connect & Share</h4>
+        <div class="flex gap-sm">
+          <span onclick="shareWebsite()" title="Share Website" class="zoom-popup-sm material-symbols-outlined text-on-surface-variant hover:text-white hover:bg-primary cursor-pointer transition-all bg-surface-container-highest p-2 rounded-full">share</span>
+          <span onclick="openContactModal('Email Support', 'Contact us at care@uromedclinic.com')" title="Email Us" class="zoom-popup-sm material-symbols-outlined text-on-surface-variant hover:text-white hover:bg-primary cursor-pointer transition-all bg-surface-container-highest p-2 rounded-full">mail</span>
+          <a href="tel:+18005550199" title="Call Us" class="zoom-popup-sm material-symbols-outlined text-on-surface-variant hover:text-white hover:bg-primary cursor-pointer transition-all bg-surface-container-highest p-2 rounded-full">call</a>
+        </div>
+        <p class="font-label-sm text-label-sm text-on-surface-variant mt-auto">© 2026 UroMed CLINIC. Professional Healthcare Services.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Dynamic Interactive Modals & Toast System -->
+  
+  <!-- General Modal Structure -->
+  <div id="interactive-modal" class="fixed inset-0 z-50 flex items-center justify-center bg-black/50 backdrop-blur-sm opacity-0 pointer-events-none transition-opacity duration-300 modal-backdrop">
+    <div id="modal-card" class="bg-surface rounded-3xl p-lg shadow-2xl border border-outline-variant/30 max-w-lg w-full mx-md transform scale-90 opacity-0 modal-card relative">
+      <button onclick="closeModal()" class="zoom-popup-sm absolute top-4 right-4 text-on-surface-variant hover:text-primary w-8 h-8 rounded-full bg-surface-container hover:bg-surface-container-high flex items-center justify-center">
+        <span class="material-symbols-outlined text-xl">close</span>
+      </button>
+      <div id="modal-content">
+        <!-- Content inserted dynamically -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification Container -->
+  <div id="toast-container" class="fixed bottom-5 right-5 z-50 flex flex-col gap-sm pointer-events-none"></div>
+
+  <!-- JavaScript Interactivity Code -->
+  <script>
+    // Toast Notification System
+    function showToast(message, type = 'success') {
+      const container = document.getElementById('toast-container');
+      const toast = document.createElement('div');
+      const bg = type === 'success' ? 'bg-primary text-white' : (type === 'error' ? 'bg-error text-white' : 'bg-surface-container-highest text-on-surface');
+      const icon = type === 'success' ? 'check_circle' : (type === 'error' ? 'warning' : 'info');
+
+      toast.className = `zoom-popup pointer-events-auto flex items-center gap-sm ${bg} px-md py-sm rounded-2xl shadow-xl border border-white/20 transition-all transform translate-y-4 opacity-0`;
+      toast.innerHTML = `<span class="material-symbols-outlined text-xl">${icon}</span><span class="font-label-md font-semibold">${message}</span>`;
+      
+      container.appendChild(toast);
+      setTimeout(() => {
+        toast.classList.remove('translate-y-4', 'opacity-0');
+      }, 50);
+
+      setTimeout(() => {
+        toast.classList.add('translate-y-4', 'opacity-0');
+        setTimeout(() => toast.remove(), 300);
+      }, 3500);
+    }
+
+    // Modal Control Functions
+    function openModalHtml(htmlContent) {
+      const modal = document.getElementById('interactive-modal');
+      const card = document.getElementById('modal-card');
+      const content = document.getElementById('modal-content');
+      
+      content.innerHTML = htmlContent;
+      modal.classList.remove('opacity-0', 'pointer-events-none');
+      card.classList.remove('scale-90', 'opacity-0');
+      card.classList.add('scale-100', 'opacity-100');
+    }
+
+    function closeModal() {
+      const modal = document.getElementById('interactive-modal');
+      const card = document.getElementById('modal-card');
+      
+      card.classList.remove('scale-100', 'opacity-100');
+      card.classList.add('scale-90', 'opacity-0');
+      setTimeout(() => {
+        modal.classList.add('opacity-0', 'pointer-events-none');
+      }, 200);
+    }
+
+    // Modal Triggers
+    function openBookingModal(slotTime = '') {
+      const timePreset = slotTime ? `Selected Time: ${slotTime}` : '';
+      openModalHtml(`
+        <div class="flex flex-col gap-md">
+          <div class="flex items-center gap-sm">
+            <span class="material-symbols-outlined text-primary text-3xl">calendar_month</span>
+            <h3 class="font-headline-lg font-bold text-on-surface">Book an Appointment</h3>
+          </div>
+          <p class="font-body-sm text-on-surface-variant">Fill in your details below and our medical coordinator will confirm your appointment shortly.</p>
+          ${timePreset ? `<div class="bg-primary-container/20 text-primary p-sm rounded-xl font-label-md font-bold">${timePreset}</div>` : ''}
+          <form onsubmit="handleBookingSubmit(event)" class="flex flex-col gap-sm">
+            <div>
+              <label class="font-label-sm font-bold text-on-surface block mb-1">Full Name</label>
+              <input type="text" required placeholder="John Doe" class="w-full px-sm py-xs rounded-xl border border-outline-variant focus:border-primary focus:outline-none font-body-sm bg-surface-container-low" />
+            </div>
+            <div class="grid grid-cols-2 gap-sm">
+              <div>
+                <label class="font-label-sm font-bold text-on-surface block mb-1">Phone Number</label>
+                <input type="tel" required placeholder="+1 (555) 000-0000" class="w-full px-sm py-xs rounded-xl border border-outline-variant focus:border-primary focus:outline-none font-body-sm bg-surface-container-low" />
+              </div>
+              <div>
+                <label class="font-label-sm font-bold text-on-surface block mb-1">Select Doctor</label>
+                <select class="w-full px-sm py-xs rounded-xl border border-outline-variant focus:border-primary focus:outline-none font-body-sm bg-surface-container-low">
+                  <option>Dr. Aris Thorne (Senior Urologist)</option>
+                  <option>Dr. Elena Vance (Nephrologist)</option>
+                  <option>Dr. Marcus Wright (Uro-Surgeon)</option>
+                  <option>Dr. Sarah Chen (Diagnostics)</option>
+                </select>
+              </div>
+            </div>
+            <div>
+              <label class="font-label-sm font-bold text-on-surface block mb-1">Preferred Date</label>
+              <input type="date" required class="w-full px-sm py-xs rounded-xl border border-outline-variant focus:border-primary focus:outline-none font-body-sm bg-surface-container-low" />
+            </div>
+            <button type="submit" class="zoom-popup mt-sm bg-primary text-white font-bold py-sm rounded-xl shadow-md hover:bg-primary-container transition-all">Confirm Booking</button>
+          </form>
+        </div>
+      `);
+    }
+
+    function handleBookingSubmit(e) {
+      e.preventDefault();
+      closeModal();
+      showToast('Appointment request submitted successfully! We will call you to confirm.');
+    }
+
+    function openEmergencyModal() {
+      openModalHtml(`
+        <div class="flex flex-col gap-md text-center">
+          <div class="w-16 h-16 rounded-full bg-error-container text-error flex items-center justify-center mx-auto animate-bounce">
+            <span class="material-symbols-outlined text-4xl">emergency</span>
+          </div>
+          <h3 class="font-headline-lg font-bold text-error">UroMed Emergency Line</h3>
+          <p class="font-body-sm text-on-surface-variant">If you are experiencing severe pain, acute urinary retention, or heavy bleeding, please contact emergency services immediately.</p>
+          <div class="flex flex-col gap-sm mt-xs">
+            <a href="tel:+18005550199" class="zoom-popup bg-error text-white font-bold py-md px-md rounded-2xl flex items-center justify-center gap-sm shadow-lg text-lg">
+              <span class="material-symbols-outlined text-2xl">call</span> Call 24/7 Hotline: +1 800 555 0199
+            </a>
+            <a href="tel:911" class="zoom-popup bg-surface-container-high text-on-surface font-bold py-sm px-md rounded-2xl flex items-center justify-center gap-sm">
+              <span class="material-symbols-outlined">local_hospital</span> Dial 911 (Ambulance)
+            </a>
+          </div>
+        </div>
+      `);
+    }
+
+    function openDoctorModal(name, role, days, timing, bio = '') {
+      openModalHtml(`
+        <div class="flex flex-col gap-md">
+          <div class="flex items-center gap-md">
+            <div class="w-16 h-16 rounded-full bg-primary-container text-white font-bold text-2xl flex items-center justify-center shadow-md">
+              ${name.split(' ').map(n=>n[0]).join('')}
+            </div>
+            <div>
+              <h3 class="font-headline-lg font-bold text-on-surface">${name}</h3>
+              <p class="font-body-sm text-primary font-semibold">${role}</p>
+            </div>
+          </div>
+          <div class="bg-surface-container-low p-md rounded-2xl flex flex-col gap-xs border border-outline-variant/20">
+            <div class="flex justify-between"><span class="font-bold text-on-surface">Available Days:</span><span class="text-primary font-bold">${days}</span></div>
+            <div class="flex justify-between"><span class="font-bold text-on-surface">Consultation Hours:</span><span class="text-on-surface-variant">${timing}</span></div>
+          </div>
+          ${bio ? `<p class="font-body-sm text-on-surface-variant">${bio}</p>` : ''}
+          <button onclick="openBookingModal()" class="zoom-popup bg-primary text-white font-bold py-sm rounded-xl shadow-md hover:bg-primary-container">Book Consultation with ${name}</button>
+        </div>
+      `);
+    }
+
+    function openServiceModal(title, description = '') {
+      openModalHtml(`
+        <div class="flex flex-col gap-md">
+          <div class="w-12 h-12 rounded-2xl bg-primary-container/20 text-primary flex items-center justify-center font-bold">
+            <span class="material-symbols-outlined text-3xl">medical_information</span>
+          </div>
+          <h3 class="font-headline-lg font-bold text-on-surface">${title}</h3>
+          <p class="font-body-md text-on-surface-variant">${description || 'Our dedicated team provides cutting-edge care tailored to your unique healthcare requirements.'}</p>
+          <div class="flex justify-end gap-sm mt-sm">
+            <button onclick="closeModal()" class="zoom-popup-sm px-md py-xs rounded-xl bg-surface-container font-bold text-on-surface">Close</button>
+            <button onclick="openBookingModal()" class="zoom-popup-sm px-md py-xs rounded-xl bg-primary text-white font-bold">Book Service</button>
+          </div>
+        </div>
+      `);
+    }
+
+    function openInsuranceModal(providerName) {
+      openModalHtml(`
+        <div class="flex flex-col gap-md text-center">
+          <div class="w-16 h-16 rounded-full bg-emerald-500/20 text-emerald-600 font-bold text-2xl flex items-center justify-center mx-auto">
+            <span class="material-symbols-outlined text-3xl">verified</span>
+          </div>
+          <h3 class="font-headline-lg font-bold text-on-surface">${providerName} Insurance</h3>
+          <p class="font-body-sm text-on-surface-variant">${providerName} is fully covered at UroMed CLINIC for consultations, diagnostic imaging, and surgical procedures.</p>
+          <button onclick="closeModal()" class="zoom-popup bg-primary text-white font-bold py-sm rounded-xl shadow-md">Got It</button>
+        </div>
+      `);
+    }
+
+    function openArticleModal(title, category, content) {
+      openModalHtml(`
+        <div class="flex flex-col gap-md">
+          <span class="text-xs uppercase tracking-widest font-bold text-primary">${category}</span>
+          <h3 class="font-headline-lg font-bold text-on-surface">${title}</h3>
+          <p class="font-body-md text-on-surface-variant leading-relaxed">${content}</p>
+          <button onclick="closeModal()" class="zoom-popup bg-primary text-white font-bold py-sm rounded-xl mt-sm">Back to Articles</button>
+        </div>
+      `);
+    }
+
+    function openBlogModal(title, category, content) {
+      openArticleModal(title, category, content);
+    }
+
+    function openTestimonialModal(name, quote) {
+      openModalHtml(`
+        <div class="flex flex-col gap-md text-center">
+          <div class="flex justify-center text-amber-500">
+            <span class="material-symbols-outlined text-2xl" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-2xl" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-2xl" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-2xl" style="font-variation-settings: 'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-2xl" style="font-variation-settings: 'FILL' 1;">star</span>
+          </div>
+          <p class="font-body-lg text-on-surface-variant italic">"${quote}"</p>
+          <h4 class="font-headline-sm font-bold text-on-surface">- ${name}</h4>
+          <button onclick="closeModal()" class="zoom-popup bg-primary text-white font-bold py-xs px-lg rounded-xl mx-auto">Close</button>
+        </div>
+      `);
+    }
+
+    function openUserModal() {
+      openModalHtml(`
+        <div class="flex flex-col gap-md">
+          <div class="flex items-center gap-md">
+            <div class="w-12 h-12 rounded-full bg-primary-container text-white flex items-center justify-center font-bold">
+              <span class="material-symbols-outlined text-2xl">person</span>
+            </div>
+            <div>
+              <h3 class="font-headline-sm font-bold text-on-surface">Patient Portal</h3>
+              <p class="font-body-sm text-on-surface-variant">Sign in or view quick records</p>
+            </div>
+          </div>
+          <div class="flex flex-col gap-xs">
+            <button onclick="showToast('Redirecting to secure login...'); closeModal();" class="zoom-popup p-sm bg-surface-container-low hover:bg-primary/10 rounded-xl text-left font-bold text-on-surface flex items-center gap-sm">
+              <span class="material-symbols-outlined text-primary">login</span> Sign In to Portal
+            </button>
+            <button onclick="showToast('Loading medical records...'); closeModal();" class="zoom-popup p-sm bg-surface-container-low hover:bg-primary/10 rounded-xl text-left font-bold text-on-surface flex items-center gap-sm">
+              <span class="material-symbols-outlined text-primary">folder_shared</span> My Medical Records
+            </button>
+            <button onclick="openBookingModal();" class="zoom-popup p-sm bg-surface-container-low hover:bg-primary/10 rounded-xl text-left font-bold text-on-surface flex items-center gap-sm">
+              <span class="material-symbols-outlined text-primary">event_available</span> My Appointments
+            </button>
+          </div>
+        </div>
+      `);
+    }
+
+    function openReviewsModal() {
+      showToast('Rating: 4.9/5 stars based on 500+ patient reviews.');
+    }
+
+    function openContactModal(title, text) {
+      showToast(`${title}: ${text}`);
+    }
+
+    function shareWebsite() {
+      if (navigator.share) {
+        navigator.share({
+          title: 'UroMed CLINIC',
+          text: 'Check out UroMed CLINIC for expert urological medical care!',
+          url: window.location.href
+        }).catch(() => {});
+      } else {
+        navigator.clipboard.writeText(window.location.href);
+        showToast('Website link copied to clipboard!');
+      }
+    }
+
+    function scrollToSection(id) {
+      const el = document.getElementById(id);
+      if (el) {
+        el.scrollIntoView({ behavior: 'smooth' });
+      }
+    }
+
+    // Keyboard Access & Close
+    document.addEventListener('keydown', function(e) {
+      if (e.key === 'Escape') {
+        closeModal();
+      }
+    });
+  </script>
+</body>
+</html>

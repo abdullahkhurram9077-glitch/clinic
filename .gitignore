@@ -1,0 +1,9 @@
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Server scripts
+# server.ps1 (optional, can be kept if user wants it)
